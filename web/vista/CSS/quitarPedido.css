@@ -1,0 +1,29 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #FAFAFA;
+    color: #1F2937;
+    text-align: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #7F1D1D;
+    margin-bottom: 30px;
+}
+
+.volver {
+    background: #B91C1C;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.volver:hover {
+    background: #991B1B;
+}

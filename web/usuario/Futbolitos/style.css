@@ -1,0 +1,150 @@
+.carousel {
+    position: relative;
+    width: 550px;
+    height: 100%;
+    overflow: hidden;
+    border: 5px solid black;
+}
+
+.imagenesSeguimiento {
+    display: flex;
+    height: 100%;
+}
+
+.deslizador {
+    width: 550px;
+    height: 100%;
+}
+
+.deslizador img {
+    width: 100%;
+    height: 100%;
+}
+
+.imagenesbotonAnt {
+    position: absolute;
+    top: 50%;
+    background-color: black;
+    color: white;
+    border: none;
+    font-size: 25px;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+}
+.imagenesbotonSig {
+    position: absolute;
+    top: 50%;
+    background-color: black;
+    color: white;
+    border: none;
+   font-size: 25px;
+    padding: 10px 15px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.imagenesbotonAnt {
+    left: 0;
+}
+
+.imagenesbotonSig {
+    right: 0;
+}
+
+.PP{
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    align-items: center;
+}
+
+.imgPP{
+    height: 650px;
+    width: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.imgPP img{
+    height: 100%;
+    width: 550px;
+    border: 5px solid black;
+}
+
+
+
+.infosPP{
+    height: 100%;
+    width: 50%;
+
+
+    display: flex;
+    justify-content: center;
+}
+
+.TextoPP{
+    height: 100%;
+    width: 50%;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+}
+hr {
+    border: none;                   
+    height: 2px;                    
+    background-color: black;      
+    margin-top: 8px;                  
+    margin-bottom: 0px;
+}
+
+.TituloPP{
+    font-family: abadi-mt;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+.ValorPP, .ImpuestosPP, .InfoPP, .botonPP{
+    font-family: Arial, sans-serif;
+    margin-top: 5px;
+    font-size: large;
+}
+.DefPP, .PenaPP, .InfoExtraPP{
+    font-family: Arial, sans-serif;
+    letter-spacing: 1px;
+
+}
+.botonPP{
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+}
+.botonPP a{
+    display: flex;
+    justify-content: center;
+
+    padding: 2%;
+    border-radius: 10px;
+    background-color: black;
+
+    text-decoration: none;
+    color: white;
+    letter-spacing: 1.5px;
+}
+.DefPP, .PenaPP, .InfoExtraPP{
+    display: flex;
+    justify-content: space-between;
+}
+
+.link333{
+    margin-left: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.link333:hover{
+    text-decoration: underline;
+}

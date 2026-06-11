@@ -1,0 +1,12 @@
+.red {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: #FAFAFA;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    color: #7F1D1D;
+    text-align: center;
+}
