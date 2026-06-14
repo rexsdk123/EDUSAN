@@ -4,7 +4,7 @@
 
 <html>
     <head>
-        <title>ARRAYLABS: EDUSAN</title>
+        <title>EDUSAN</title>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
@@ -50,6 +50,18 @@
         <section class="Lorem1">
             <div class="Lorem1T">EDUSAN ahora con ARRAYLABS.</div>
             <div class="Lorem2T">Ofrecemos los mejores productos para tus fiestas!!!</div>
+        </section>
+
+        <section class="UltimaInfo">
+            <div class="ImgU">
+                <img src="IMG/actualiza.png" alt="">
+                <a href="actualizarDatitos.jsp" class="LinkActualiza">
+            </div>
+            <div class="TextoU">
+                <h1>¿Te mudaste y necesitas cambiar tus datos?</h1>
+                <p>Haz click aquí y actualiza tus datos</p>
+                </a>
+            </div>
         </section>
 
         <section class="Tresinfos">
@@ -138,6 +150,19 @@
                 <img src="IMG/fraude.png" alt="">
             </div>
         </section>
+
+        <section class="UltimaInfo">
+            <a href="borrarcuenta.html" class="LinkActualiza">
+                <div class="TextoU">
+                    <h1>¿No crees necesitar más los servicios de EDUSAN?</h1>
+                    <p>Haz click aquí y elimina tu cuenta</p>
+                </div>
+            </a>
+            <div class="ImgU">
+                <img src="IMG/peligro.png" alt="">
+            </div>
+        </section>
+
 
         <footer class="pie">
             ARRAYLABS

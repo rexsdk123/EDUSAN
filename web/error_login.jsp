@@ -2,36 +2,95 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Debug Login</title>
-         <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
+        <title>EDUSAN: Error de autenticacion</title>
+        <meta charset="UTF-8">
+        <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
+
+        <style>
+            *{
+                margin:0;
+                padding:0;
+                box-sizing:border-box;
+            }
+
+            body{
+                font-family:Arial,sans-serif;
+                background:#FAFAFA;
+                display:flex;
+                justify-content:center;
+                align-items:center;
+                min-height:100vh;
+            }
+
+            .contenedor{
+                background:white;
+                padding:40px;
+                border-radius:16px;
+                border:1px solid #E5E7EB;
+                text-align:center;
+                width:350px;
+            }
+
+            h1{
+                color:#7F1D1D;
+                margin-bottom:15px;
+            }
+
+            p{
+                color:#4B5563;
+                margin-bottom:25px;
+            }
+
+            a{
+                display:block;
+                text-decoration:none;
+                background:#B91C1C;
+                color:white;
+                padding:12px;
+                border-radius:8px;
+                font-weight:bold;
+            }
+
+            a:hover{
+                background:#991B1B;
+            }
+        </style>
+
     </head>
     <body>
 
-        <h2>Error de autenticación</h2>
 
-        <p><b>URI solicitada:</b>
-            <%= request.getAttribute("jakarta.servlet.forward.request_uri")%>
-        </p>
+        <%
+            String name = (String) request.getAttribute("javax.servlet.forward.request_uri");
+            if (name != null && name.contains("/usuario/")) {
+        %>
+        <div class="contenedor">
+            <h1>Acceso denegado</h1>
 
-        <p><b>Usuario autenticado:</b>
-            <%= request.getRemoteUser()%>
-        </p>
+            <p>
+                Fallo el captcha.
+            </p>
 
-        <p><b>Principal:</b>
-            <%= request.getUserPrincipal()%>
-        </p>
+            <a href="javascript:history.back()">
+                Volver a intentar
+            </a>
+        </div>
+        <%
+        } else {%>
+        <div class="contenedor">
+            <h1>Acceso denegado</h1>
 
-        <p><b>Rol ADMIN:</b>
-            <%= request.isUserInRole("ADMIN")%>
-        </p>
+            <p>
+                Usuario o contraseña incorrectos.
+            </p>
 
-        <p><b>Rol USUARIO:</b>
-            <%= request.isUserInRole("USUARIO")%>
-        </p>
-
-        <p><b>Rol USUARIO2:</b>
-            <%= request.isUserInRole("USUARIO2")%>
-        </p>
+            <a href="javascript:history.back()">
+                Volver a intentar
+            </a>
+        </div>
+        <%
+            }
+        %>
 
     </body>
 </html>

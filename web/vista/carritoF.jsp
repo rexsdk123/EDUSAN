@@ -7,7 +7,7 @@
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <link href="CSS/Nstyle3.css" rel="stylesheet" type="text/css">
         <link rel="stylesheet" href="CSS/red.css">
-        <title>Carrito</title>
+        <title>EDUSAN: Carrito</title>
     </head>
     <body>
 

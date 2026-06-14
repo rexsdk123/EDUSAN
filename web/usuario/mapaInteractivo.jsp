@@ -3,7 +3,7 @@
 <html>
 <head>
     <meta charset="UTF-8">
-    <title>Mapa interactivo</title>
+    <title>EDUSAN: Mapa interactivo</title>
 
     <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
 

@@ -77,3 +77,19 @@ form {
 .link:hover {
     color: #7F1D1D;
 }
+
+.volver{
+    display:block;
+    width:250px;
+    margin:20px auto 0;
+    text-align:center;
+    text-decoration:none;
+    background:#7F1D1D;
+    color:white;
+    padding:15px;
+    border-radius:12px;
+}
+
+.volver:hover{
+    background:#991B1B;
+}

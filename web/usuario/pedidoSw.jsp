@@ -16,7 +16,7 @@
         <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
         <meta http-equiv="refresh" content="1; url=indexJSP.jsp">
         <link rel="stylesheet" href="CSS/red.css">
-        <title>ARRAYLABS: Pedido</title>
+        <title>EDUSAN: Pedido</title>
     </head>
     <body>
         <%

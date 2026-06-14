@@ -8,7 +8,7 @@ public class conexionBase {
     public static Connection conectar() {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
-            Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/EDUSAN5", "edusan", "edusan123");
+            Connection con=DriverManager.getConnection("jdbc:mysql://localhost:3306/EDUSAN5", "root", "n0m3l0");
             return con;
         } catch (Exception error) {
             System.out.println("El error es: " + error);

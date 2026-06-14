@@ -31,7 +31,7 @@ if (eliminar != null) {
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>Error</title>
+        <title>EDUSAN: Error</title>
         <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
     </head>
     <body>

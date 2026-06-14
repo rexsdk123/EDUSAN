@@ -12,7 +12,7 @@
         <link rel="stylesheet" href="CSS/style.css">
         <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
         <link rel="stylesheet" href="CSS/red.css">
-        <title>ARRAYLABS: Pedido</title>
+        <title>EDUSAN: Pedido</title>
     </head>
     <body>
 

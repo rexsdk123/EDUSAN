@@ -9,11 +9,11 @@
 
 <html>
     <head>
-        <title>Producto no disponible</title>
+        <title>EDUSAN: Producto no disponible</title>
     </head>
     <body>
 
-        <h1>⚠ Producto no disponible</h1>
+        <h1>Producto no disponible</h1>
 
         <p>
             El producto <b><%=request.getAttribute("producto")%></b>

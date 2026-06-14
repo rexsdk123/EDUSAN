@@ -5,7 +5,7 @@
 <html lang="es">
     <head>
         <meta charset="UTF-8">
-        <title>ARRAYLABS: Registrar pedido</title>
+        <title>EDUSAN: Registrar pedido</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="shortcut icon" href="IMG/inflable.png" type="image/x-icon">
         <link rel="stylesheet" href="CSS/pedidos.css">

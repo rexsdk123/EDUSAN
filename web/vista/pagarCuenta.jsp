@@ -24,7 +24,7 @@
 
 <html>
     <head>
-        <title>Pago</title>
+        <title>EDUSAN: Pago</title>
         <link rel="stylesheet" href="CSS/pagarCuenta.css">
     </head>
     <body>

@@ -6,7 +6,7 @@
         <link rel="stylesheet" href="CSS/cerrarSesion.css">
          <link rel="icon" type="image/png"
               href="IMG/inflable.png">
-        <title>CerrarSesion</title>
+        <title>EDUSAN: Cerrar sesión</title>
     </head>
     <body>
         <%

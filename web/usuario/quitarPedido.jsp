@@ -19,7 +19,7 @@
             ArrayList<insertarDatosGeneral> rentitas = DP.obtenerDatitos();
             int id = Integer.parseInt(request.getParameter("idEliminar"));
             if (eliminar != null && id >= 0) {
-                boolean exito = DP.quitarRenta(id, rentitas, usuarioEli);
+                boolean exito = DP.completarPedido(id, rentitas, usuarioEli);
                 if (exito == true) {
         %>
         <h1>Renta Eliminada exitosamente</h1>

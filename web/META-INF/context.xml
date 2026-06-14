@@ -4,7 +4,7 @@
 
     <Realm
         className="org.apache.catalina.realm.JDBCRealm"
-        connectionURL="jdbc:mysql://localhost/edusan5?user=edusan&amp;password=edusan123"
+        connectionURL="jdbc:mysql://localhost/EDUSAN5?user=root&amp;password=n0m3l0"
         driverName="com.mysql.cj.jdbc.Driver"
         roleNameCol="ROL"
         userCredCol="CONTRASENA"

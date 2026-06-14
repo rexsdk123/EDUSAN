@@ -19,7 +19,7 @@
 <html>
     <head>
         <meta charset="UTF-8">
-        <title>Mis Pedidos | EDUSAN</title>
+        <title>EDUSAN: Mis pedidos</title>
 
         <style>
 
@@ -114,7 +114,7 @@
             if (pedidos.size() == 0) {
         %>
 
-        <h2>No tienes pedidos registrados.</h2>
+        <h2>Aún no han comenzado las aventuras... pero puedes ordenar desde cualquier instante</h2>
 
         <%
         } else {

@@ -9,7 +9,7 @@
         <link rel="stylesheet" href="CSS/red.css">
         <link rel="icon" type="image/png"
               href="IMG/inflable.png">
-        <title>Carrito</title>
+        <title>EDUSAN: Carrito</title>
     </head>
     <body>
 
@@ -31,7 +31,7 @@
         %>
         <header>
             <div class="MARCA">
-                <p><a href="indexJSP.jsp"><b>ARRAYLABS</b></a></p>
+                <p><a href="indexJSP.jsp"><b>EDUSAN</b></a></p>
             </div>
 
             <div class="LINKS">

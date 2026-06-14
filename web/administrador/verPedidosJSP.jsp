@@ -13,7 +13,7 @@
     <body>
 
 
-        <h1>PEDIDOS DE CLIENTES</h1>
+        <h1>EDUSAN: PEDIDOS DE CLIENTES</h1>
 
         <h3>Bienvenido <%= request.getRemoteUser()%></h3>
 
@@ -22,6 +22,8 @@
             <a href="verPedidosJSP.jsp?tipo=activo" class="link">Pedidos Activos</a>
 
             <a href="verPedidosJSP.jsp?tipo=finalizado" class="link">Pedidos Completados</a>
+            
+            <a href="estadisticasAdmin.jsp" class="link">Estadísticas</a>
 
         </div>
 
@@ -114,12 +116,29 @@
             <tr>
                 <th>Método de Pago</th>
                 <th>Fecha de pago</th>
+                    <%
+                        if (datito.getNombre_tarjeta() == null) {
+                        } else {
+                    %>
                 <th>Nombre de la tarjeta</th>
+                    <%
+                        }
+                    %>
+
             </tr>
 
             <td><%=datito.getPago_mostrar()%></td>
+            
             <td><%= new java.text.SimpleDateFormat("dd/MM/yyyy HH:mm:ss").format(datito.getFecha_pago())%></td>
+
+            <%
+                if (datito.getNombre_tarjeta() == null) {
+                } else {
+            %>
             <td><%=datito.getNombre_tarjeta()%></td>
+            <%
+                }
+            %>
 
         </table>
 
@@ -131,7 +150,7 @@
             }
         %>
 
-        <a href="logout.jsp" class="link">Regresar al inicio</a>
+        <a href="../index.html" class="volver">Regresar al inicio</a>
 
     </body>
 

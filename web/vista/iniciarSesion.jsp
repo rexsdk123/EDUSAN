@@ -7,7 +7,7 @@
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 
         <link rel="stylesheet" href="CSS/red.css">
-        <title>Sesion iniciada</title>
+        <title>EDUSAN: Sesión iniciada</title>
     </head>
     <body>
         <%

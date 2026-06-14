@@ -110,12 +110,7 @@
     <div class="card">
         <h2>📍 Zona de cobertura</h2>
 
-        <iframe 
-            class="mapa"
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120467.44258857447!2d-99.13257331298091!3d19.34282738141643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce028207270789%3A0xc1e59250ec54f8a9!2sIztapalapa%2C%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1776799598671!5m2!1ses-419!2smx"
-            allowfullscreen=""
-            loading="lazy">
-        </iframe>
+       <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d120467.44258857447!2d-99.13257331298095!3d19.34282738141643!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85ce028207270789%3A0xc1e59250ec54f8a9!2sIztapalapa%2C%20Ciudad%20de%20M%C3%A9xico%2C%20CDMX!5e0!3m2!1ses-419!2smx!4v1781380077864!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
 
         <p class="nota">
             *El área mostrada es aproximada.

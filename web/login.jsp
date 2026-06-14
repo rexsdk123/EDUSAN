@@ -2,7 +2,7 @@
 <!DOCTYPE html>
 <html>
     <head>
-        <title>Login a EDUSAN</title>
+        <title>EDUSAN</title>
         <meta charset="UTF-8">        
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="icon" type="image/png"
@@ -106,6 +106,13 @@
                 background: #B91C1C;
             }
         </style>
+        <script>
+            window.onload = function () {
+                document.getElementById("usu").reset();
+                document.getElementById("contra").reset();
+                document.getElementById("verificacion").reset();
+            };
+        </script>
     </head>
     <body>
         <div>
@@ -119,7 +126,7 @@
                 <input type="hidden" name="j_username" autocomplete="username" required class="texto" value="USUARIO" />
                 <br/><br/>
                 <label>Escibre SoyHumano:</label>
-                <input type="text" name="j_password" autocomplete="current-password" required class="texto" />
+                <input type="text" name="j_password" autocomplete="current-password" required class="texto" id="verificacion"/>
                 <br/><br/><br>
                 <button type="submit">Entrar</button>
             </form>
@@ -129,10 +136,10 @@
             <br><br>
             <form method="post" action="<%= request.getContextPath()%>/j_security_check">
                 <label>Usuario:</label>
-                <input type="text" name="j_username" autocomplete="username" required class="texto" />
+                <input type="text" name="j_username" autocomplete="username" required class="texto" id="usu"/>
                 <br/><br/>
                 <label>Contraseña:</label>
-                <input type="password" name="j_password" autocomplete="current-password" required class="texto" />
+                <input type="password" name="j_password" autocomplete="current-password" required class="texto" id="contra" />
                 <br/><br/><br>
                 <button type="submit">Entrar</button>
             </form>

@@ -7,7 +7,7 @@
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <link rel="icon" type="image/png" href="IMG/inflable.png">
         <link rel="stylesheet" href="CSS/red.css">
-        <title>Sesion iniciada</title>
+        <title>EDUSAN: Sesion iniciada</title>
     </head>
     <body>
         <%

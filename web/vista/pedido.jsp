@@ -16,7 +16,7 @@
     </head>
     <body>
 
-```
+
     <%
         guardarDatosPedidos save = new guardarDatosPedidos();
 
@@ -105,6 +105,6 @@
     <p class="red">Redirigiendo...</p>
 
 </body>
-```
+
 
 </html>

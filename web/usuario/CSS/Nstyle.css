@@ -255,3 +255,15 @@ hr {
     background: #E5E7EB;
     margin: 20px 0;
 }
+
+.LinkActualiza{
+    color: inherit;
+    text-decoration: none;
+}
+
+.LinkActualiza,
+.LinkActualiza:link,
+.LinkActualiza:visited{
+    color: inherit;
+    text-decoration: none;
+}

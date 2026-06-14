@@ -7,7 +7,7 @@
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <meta http-equiv="refresh" content="1; url=../usuario/pedidos.html">
-        <title>Cambiar contraseña</title>
+        <title>EDUSAN: Cambiar contraseña</title>
         <link rel="stylesheet" href="CSS/red.css">
     </head>
     <body>
